@@ -1,0 +1,17 @@
+.git
+.next
+.playwright-mcp
+node_modules
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+backend/db.sqlite3
+backend/.env
+.env
+.env.*
+tsconfig.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
